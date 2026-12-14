@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10131c" />
+    <meta name="description" content="Test your reflexes with this quick reaction-time challenge." />
+    <title>Reflex — Reaction Time Challenge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Reflex home"><span class="brand-mark">R</span> reflex<span class="brand-dot">.</span></a>
+        <span class="top-note"><span class="live-dot"></span> YOUR REFLEXES, MEASURED</span>
+      </header>
+
+      <section class="game-layout" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow">A LITTLE TEST OF YOUR NERVES</p>
+          <h1 id="page-title">How quick<br />are <span>you?</span></h1>
+          <p class="description">Wait for the color to change, then hit the button as fast as you can. No warm-up. No excuses.</p>
+          <div class="how-to">
+            <span class="step-number">01</span>
+            <p>Press the button to begin</p>
+            <span class="step-line"></span>
+            <span class="step-number">02</span>
+            <p>Wait for green</p>
+            <span class="step-line"></span>
+            <span class="step-number">03</span>
+            <p>React!</p>
+          </div>
+        </div>
+
+        <div class="game-card">
+          <div class="card-topline"><span>REACTION TEST</span><span class="round-label">ROUND <b id="round">01</b></span></div>
+          <button class="target" id="target" type="button" aria-live="polite" aria-label="Start reaction test">
+            <span class="target-icon" aria-hidden="true"><span></span></span>
+            <span class="target-message" id="target-message">Click to start</span>
+            <span class="target-hint" id="target-hint">and get ready</span>
+          </button>
+          <div class="card-footer">
+            <div class="result-block"><span class="stat-label">LAST REACTION</span><span class="stat-value" id="last-result">— <small>ms</small></span></div>
+            <div class="divider"></div>
+            <div class="result-block"><span class="stat-label">PERSONAL BEST</span><span class="stat-value best-value" id="best-result">— <small>ms</small></span></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer"><span>Most people react in <b>200–250 ms</b></span><span class="footer-right">BUILT FOR FUN <span class="footer-star">✳</span></span></footer>
+    </main>
+  </body>
+</html>
